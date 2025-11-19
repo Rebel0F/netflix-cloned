@@ -251,6 +251,66 @@ footer.questions {
   }
 }
 
+@media screen and (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .hero > :nth-child(1) {
+    font-size: 24px;
+  }
+
+  .hero > :nth-child(2),
+  .hero > :nth-child(3) {
+    font-size: 16px;
+    text-align: center;
+    padding: 0 10px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .secImg img,
+  .secImg video {
+    width: 250px;
+  }
+
+  section.first > div {
+    padding: 20px 0;
+    align-items: center;
+    text-align: center;
+  }
+
+  .faq h2 {
+    font-size: 32px;
+  }
+
+  .faqbox {
+    max-width: 90vw;
+    font-size: 18px;
+    padding: 16px;
+  }
+
+  footer {
+    max-width: 90vw;
+    padding: 50px 0;
+    text-align: center;
+  }
+
+  .footer {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .footer-item {
+    align-items: center;
+  }
+}
+
 @media screen and (max-width: 1300px) {
   .footer {
     display: grid;
